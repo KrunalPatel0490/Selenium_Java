@@ -12,14 +12,14 @@ jobs:
     
     services:
       selenium-hub:
-        image: selenium/hub:4.8.3-20230627
+        image: selenium/hub:4.16.1
         ports:
           - 4442:4442
           - 4443:4443
           - 4444:4444
         
       chrome:
-        image: selenium/node-chrome:4.8.3-20230627
+        image: selenium/node-chrome:4.16.1
         env:
           SE_EVENT_BUS_HOST: selenium-hub
           SE_EVENT_BUS_PUBLISH_PORT: 4442
