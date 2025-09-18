@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  chrome:
+    image: selenium/node-chrome:4.8.3-20230627
+    shm_size: 2gb
+    depends_on:
+      - selenium-hub
+    environment:
+      - SE_EVENT_BUS_HOST=selenium-hub
+      - SE_EVENT_BUS_PUBLISH_PORT=4442
+      - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
+      - SE_NODE_MAX_SESSIONS=4
+    ports:
+      - "7900:7900"
+
+  selenium-hub:
+    image: selenium/hub:4.8.3-20230627
+    container_name: selenium-hub
+    ports:
+      - "4442:4442"
+      - "4443:4443"
+      - "4444:4444"
+
+  tests:
+    build: .
+    depends_on:
+      - chrome
+      - selenium-hub
+    environment:
+      - SELENIUM_HUB_URL=http://selenium-hub:4444/wd/hub
+      - BROWSER=chrome
+      - HEADLESS=true
+    volumes:
+      - ./test-output:/app/test-output

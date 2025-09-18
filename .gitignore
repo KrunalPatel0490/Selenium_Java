@@ -30,15 +30,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# Docker
-.dockerignore
-Dockerfile
-docker-compose*.yml
-
 # Local configuration
 *.properties
-*.yml
-*.yaml
 !src/test/resources/*.properties
 !src/test/resources/*.yml
 !src/test/resources/*.yaml

@@ -1,0 +1,31 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+test-output/
+
+# Logs
+*.log
+
+# Local configuration
+*.properties
+*.yml
+*.yaml
+!src/test/resources/*.properties
+!src/test/resources/*.yml
+!src/test/resources/*.yaml
