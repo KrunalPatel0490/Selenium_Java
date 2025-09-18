@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-18T05:17:38 CDT" name="Selenium Test Automation Suite" finished-at="2025-09-18T05:23:18 CDT" duration-ms="340182">
+    <groups>
+    </groups>
+    <test started-at="2025-09-18T05:17:38 CDT" name="Chrome Tests" finished-at="2025-09-18T05:23:18 CDT" duration-ms="340182">
+      <class name="com.automation.tests.LoginTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:37 CDT" name="loadConfig" finished-at="2025-09-18T05:17:37 CDT" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUpSuite()[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:37 CDT" name="setUpSuite" finished-at="2025-09-18T05:17:38 CDT" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpSuite -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:40 CDT" name="setUp" finished-at="2025-09-18T05:17:47 CDT" duration-ms="7153" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:47 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:17:50 CDT" duration-ms="2555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC001, Description=Valid login with correct credentials, Username=student, Password=Password123, ExpectedErrorMessage=, ValidCredentials=true}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:50 CDT" name="tearDown" finished-at="2025-09-18T05:17:51 CDT" duration-ms="1504" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:51 CDT" name="setUp" finished-at="2025-09-18T05:17:55 CDT" duration-ms="3589" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:17:55 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:18:56 CDT" duration-ms="61201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC002, Description=Invalid username with valid password, Username=invalidUser, Password=Password123, ExpectedErrorMessage=Your username is invalid, ValidCredentials=false}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:18:56 CDT" name="tearDown" finished-at="2025-09-18T05:18:57 CDT" duration-ms="983" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:18:57 CDT" name="setUp" finished-at="2025-09-18T05:19:01 CDT" duration-ms="3991" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:19:01 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:20:02 CDT" duration-ms="61463" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC003, Description=Valid username with invalid password, Username=student, Password=wrongPassword, ExpectedErrorMessage=Your password is invalid, ValidCredentials=false}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:20:02 CDT" name="tearDown" finished-at="2025-09-18T05:20:03 CDT" duration-ms="389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:20:03 CDT" name="setUp" finished-at="2025-09-18T05:20:06 CDT" duration-ms="3118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:20:06 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:21:07 CDT" duration-ms="61343" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC004, Description=Empty username, Username=, Password=Password123, ExpectedErrorMessage=Your username is invalid, ValidCredentials=false}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:21:07 CDT" name="tearDown" finished-at="2025-09-18T05:21:08 CDT" duration-ms="317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:21:08 CDT" name="setUp" finished-at="2025-09-18T05:21:11 CDT" duration-ms="3215" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:21:11 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:22:12 CDT" duration-ms="61425" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC005, Description=Empty password, Username=student, Password=, ExpectedErrorMessage=Your password is invalid, ValidCredentials=false}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:22:12 CDT" name="tearDown" finished-at="2025-09-18T05:22:13 CDT" duration-ms="321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:22:13 CDT" name="setUp" finished-at="2025-09-18T05:22:16 CDT" duration-ms="3361" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.automation.tests.LoginTest.testLoginWithDataProvider(java.util.Map)]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[TestResult name={null} status=CREATED method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:22:16 CDT" name="testLoginWithDataProvider" description="Data-driven login tests with various test cases" data-provider="loginTestData" finished-at="2025-09-18T05:23:17 CDT" duration-ms="61285" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{TestCaseID=TC006, Description=Empty username and password, Username=, Password=, ExpectedErrorMessage=Your username is invalid, ValidCredentials=false}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithDataProvider -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:23:17 CDT" name="tearDown" finished-at="2025-09-18T05:23:18 CDT" duration-ms="729" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLoginWithDataProvider status=SUCCESS method=LoginTest.testLoginWithDataProvider(java.util.Map)[pri:0, instance:com.automation.tests.LoginTest@74e52303] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:com.automation.tests.LoginTest@74e52303]" started-at="2025-09-18T05:23:18 CDT" name="tearDownSuite" finished-at="2025-09-18T05:23:19 CDT" duration-ms="740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- com.automation.tests.LoginTest -->
+    </test> <!-- Chrome Tests -->
+  </suite> <!-- Selenium Test Automation Suite -->
+</testng-results>
