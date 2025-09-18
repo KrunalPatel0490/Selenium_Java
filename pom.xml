@@ -144,6 +144,104 @@
                     </dependency>
                 </dependencies>
             </plugin>
+            <!-- Checkstyle Plugin -->
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-checkstyle-plugin</artifactId>
+            <version>3.3.1</version>
+            <dependencies>
+                <dependency>
+                    <groupId>com.puppycrawl.tools</groupId>
+                    <artifactId>checkstyle</artifactId>
+                    <version>10.12.5</version>
+                </dependency>
+            </dependencies>
+            <executions>
+                <execution>
+                    <id>validate</id>
+                    <phase>validate</phase>
+                    <configuration>
+                        <configLocation>checkstyle.xml</configLocation>
+                        <propertyExpansion>config_loc=${project.basedir}/config</propertyExpansion>
+                        <encoding>UTF-8</encoding>
+                        <consoleOutput>true</consoleOutput>
+                        <failsOnError>true</failsOnError>
+                        <linkXRef>false</linkXRef>
+                    </configuration>
+                    <goals>
+                        <goal>check</goal>
+                    </goals>
+                </execution>
+            </executions>
+        </plugin>
+
+        <!-- Spotless Maven Plugin (for formatting) -->
+        <plugin>
+            <groupId>com.diffplug.spotless</groupId>
+            <artifactId>spotless-maven-plugin</artifactId>
+            <version>2.43.0</version>
+            <configuration>
+                <java>
+                    <googleJavaFormat>
+                        <version>1.18.1</version>
+                        <style>GOOGLE</style>
+                    </googleJavaFormat>
+                    <removeUnusedImports/>
+                    <trimTrailingWhitespace/>
+                </java>
+            </configuration>
+            <executions>
+                <execution>
+                    <phase>validate</phase>
+                    <goals>
+                        <goal>apply</goal>
+                    </goals>
+                </execution>
+            </executions>
+        </plugin>
+
+        <!-- Maven Enforcer Plugin -->
+        <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-enforcer-plugin</artifactId>
+            <version>3.1.0</version>
+            <executions>
+                <execution>
+                    <id>enforce-maven</id>
+                    <goals>
+                        <goal>enforce</goal>
+                    </goals>
+                    <configuration>
+                        <rules>
+                            <requireMavenVersion>
+                                <version>3.6.0</version>
+                            </requireMavenVersion>
+                            <requireJavaVersion>
+                                <version>11</version>
+                            </requireJavaVersion>
+                        </rules>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
+         <!-- Git Hooks Maven Plugin -->
+        <plugin>
+            <groupId>io.github.phillipuniverse</groupId>
+            <artifactId>githook-maven-plugin</artifactId>
+            <version>1.0.5</version>
+            <executions>
+                <execution>
+                    <goals>
+                        <goal>install</goal>
+                    </goals>
+                    <configuration>
+                        <hooks>
+                            <pre-commit>mvn validate</pre-commit>
+                        </hooks>
+                    </configuration>
+                </execution>
+            </executions>
+        </plugin>
         </plugins>
     </build>
 </project>

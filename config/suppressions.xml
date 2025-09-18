@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+    "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+    "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+<suppressions>
+    <!-- Suppress Javadoc checks for test code -->
+    <suppress files="[\\/]src[\\/]test[\\/]" checks="Javadoc"/>
+    
+    <!-- Suppress star import checks for test code -->
+    <suppress files="[\\/]src[\\/]test[\\/]" checks="AvoidStarImport"/>
+    
+    <!-- Suppress Javadoc checks for page object models -->
+    <suppress files="[\\/]src[\\/]main[\\/]java[\\/]com[\\/]automation[\\/]pages[\\/].*" checks="Javadoc"/>
+    
+    <!-- Suppress Javadoc checks for test utilities -->
+    <suppress files="[\\/]src[\\/]main[\\/]java[\\/]com[\\/]automation[\\/]utils[\\/].*" checks="Javadoc"/>
+    
+    <!-- Suppress Javadoc checks for test data -->
+    <suppress files="[\\/]src[\\/]main[\\/]java[\\/]com[\\/]automation[\\/]testdata[\\/].*" checks="Javadoc"/>
+    
+    <!-- Suppress Javadoc checks for base test classes -->
+    <suppress files="[\\/]src[\\/]main[\\/]java[\\/]com[\\/]automation[\\/]base[\\/]BaseTest\.java" checks="Javadoc"/>
+</suppressions>
